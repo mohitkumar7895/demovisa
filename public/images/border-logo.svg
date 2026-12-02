@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 44" fill="none">
+  <rect x="2" y="4" width="36" height="36" rx="10" fill="#071426" stroke="#C9A86A" stroke-width="1.75"/>
+  <circle cx="20" cy="22" r="10" stroke="#C9A86A" stroke-width="1.5"/>
+  <ellipse cx="20" cy="22" rx="4.5" ry="10" stroke="#C9A86A" stroke-width="1.2"/>
+  <line x1="10" y1="22" x2="30" y2="22" stroke="#C9A86A" stroke-width="1.2"/>
+  <path d="M27 11L32 9L30 14" stroke="#DFC48F" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="48" y="24" fill="#071426" font-family="Georgia, serif" font-size="20" font-weight="700" letter-spacing="3">BORDER</text>
+  <text x="49" y="36" fill="#C9A86A" font-family="sans-serif" font-size="8.5" font-weight="600" letter-spacing="2.2">GLOBAL IMMIGRATION</text>
+</svg>

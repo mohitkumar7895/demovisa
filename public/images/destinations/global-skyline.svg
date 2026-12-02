@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="1200" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071426"/>
+      <stop offset="55%" stop-color="#102B4E"/>
+      <stop offset="100%" stop-color="#0A1D36"/>
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#C9A86A" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#C9A86A" stop-opacity="0.02"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="640" fill="url(#sky)"/>
+  <circle cx="920" cy="180" r="240" fill="url(#goldGlow)"/>
+  <path d="M0 520L120 430L170 430L170 360L250 310L310 360L310 440L390 440L440 240L500 200L555 240L555 410L640 410L690 290L760 290L800 370L880 370L920 220L980 180L1035 220L1035 420L1120 420L1200 350V640H0V520Z" fill="#071426" fill-opacity="0.82"/>
+  <path d="M160 190C360 70 690 90 960 210" stroke="#C9A86A" stroke-width="2" stroke-dasharray="6 8" stroke-opacity="0.6"/>
+  <circle cx="160" cy="190" r="5" fill="#C9A86A"/>
+  <circle cx="960" cy="210" r="6" fill="#DFC48F"/>
+</svg>

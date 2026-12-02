@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <rect width="800" height="520" rx="24" fill="#102B4E"/>
+  <rect x="260" y="90" width="280" height="340" rx="18" fill="#071426" stroke="#C9A86A" stroke-width="2.5"/>
+  <circle cx="400" cy="220" r="56" stroke="#C9A86A" stroke-width="2"/>
+  <ellipse cx="400" cy="220" rx="26" ry="56" stroke="#C9A86A" stroke-width="1.5"/>
+  <line x1="344" y1="220" x2="456" y2="220" stroke="#C9A86A" stroke-width="1.5"/>
+  <rect x="366" y="344" width="68" height="36" rx="6" stroke="#DFC48F" stroke-width="2"/>
+  <circle cx="400" cy="362" r="7" fill="#C9A86A"/>
+  <text x="400" y="138" text-anchor="middle" fill="#C9A86A" font-family="Georgia, serif" font-size="18" letter-spacing="4">PASSPORT VAULT</text>
+</svg>
